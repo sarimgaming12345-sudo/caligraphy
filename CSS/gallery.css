@@ -1,0 +1,70 @@
+body{
+background-color: #241c1c;
+}
+
+.navbar {
+  padding: 0.5rem 1rem;
+  height: 60px;
+  background-color:  rgba(253, 246, 246, 0.849);
+}
+
+.navbar-brand {
+  font-size: 16px;
+  padding: 0.9rem 0.5rem;
+}
+
+.brand-text {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2rem;
+}
+
+.custom-card{
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.custom-card:hover{
+  transform:  scale(1.03);
+}
+
+.nav .nav-item a{
+  color: white;
+}
+
+.nav .nav-item:hover{
+  transition: transform 0.3s;
+  border-radius: 10px 10px 0px 0px;
+}
+
+.custom-btn {
+  background-color: #ff4c60;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 800px;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  display: inline-block;
+  margin-top: 100px;
+  margin-bottom: 200px;
+}
+
+.custom-btn:hover {
+  background-color: #e03c50;
+  transform: translateY(-2px);
+  text-decoration: none;
+  color: #fff;
+}
+
+.PRO {
+  color: white;  
+  font-size: 30px;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 65px;
+  font-weight: bold
+}

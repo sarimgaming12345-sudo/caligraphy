@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(36, 28, 28);
+}
+
+.navbar {
+  padding: 0.5rem 1rem;
+  height: 60px;
+  background-color: rgba(253, 246, 246, 0.849);
+}
+
+.navbar-brand {
+  font-size: 16px;
+  padding: 0.9rem 0.5rem;
+}
+
+.brand-text {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2rem;
+}
+
+.hero {
+  background: url('https://static.vecteezy.com/system/resources/previews/024/618/840/non_2x/antique-quill-pen-writes-elegant-calligraphy-on-parchment-document-generated-by-ai-free-photo.jpg') no-repeat center center/cover;
+  height: 80vh;
+  background-color: #241c1c;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+.hero p {
+  font-size: 1.5rem;
+}
+
+#portfolio {
+  background-color: #241c1c;
+}
+
+#portfolio h2 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.services {
+  display: flex;
+  
+  
+}
+
+.card {
+  background-color: #241c1c;
+  color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-weight: 600;
+}
+
+.card h3 {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.card p {
+  font-size: 1em;
+  color: #555;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border: 1px solid rgba(136, 63, 63, 1);
+  box-shadow: 0 6px 12px rgba(136, 63, 63, 1);
+  background-color: rgb(83, 65, 65, 0.777);
+  color: rgba(119, 66, 66, 1);
+  transition: 0.4s;
+  color: white;
+}
+
+footer {
+  width: 100%; /* make footer full width */
+  background-color: #241c1c; /* dark color */
+  color: white;
+  padding: 40px 0;
+  margin-top: 60px; /* separates it from the form */
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px;
+}
+
+.footer-column h3, .footer-column h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #fff;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin: 8px 0;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #ddd;
+  transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+  color: #fff;
+}
+
+/* Social Icons */
+.social-icons img {
+  width: 35px;
+  height: 35px;
+  margin-right: 10px;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}
+
+/* Footer Bottom */
+.footer-left {
+  text-align: center;
+  width: 100%;
+  margin-top: 20px;
+  color: #bbb;
+  font-size: 14px;
+}
+
+
+
+section {
+  background-color: #241c1c;
+}
+
+.container {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.row {
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+h2 {
+  text-align: center;
+  color: white;
+  margin-bottom: 2rem;
+}
+
+.custom-card2 {
+  border: none;
+  border-radius: 0px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.custom-card2:hover {
+  background-color: rgba(83, 65, 65, 0.51);
+  transform: scale(1.03);
+  box-shadow: 0 6px 12px rgba(83, 65, 65, 0.4);
+}
+
+.custom-card2 img {
+  height: 34vh;
+  width: 500vh;
+  object-fit: cover;
+  border-radius: 1000px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.custom-card2 img:hover {
+  box-shadow: 0 6px 12px rgba(136, 63, 63, 1);
+}
+
+.card-img2-overlay {
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .custom-card img {
+    height: 30vh;
+    width: 40vh;
+  }
+  .custom-card2 img {
+    height: 45vh;
+    width: 300vh;
+  }
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .footer-column {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .custom-card img {
+    height: 20vh;
+    width: 30vh;
+  }
+}
+
